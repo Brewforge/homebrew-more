@@ -1,0 +1,22 @@
+name: validate
+
+# The checks live in Brewforge/.github, shared with the other taps.
+on:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    uses: Brewforge/.github/.github/workflows/tap-validate.yml@main
+    with:
+      tap: brewforge/more
+      # Four of the eleven formulae are compiled per architecture and only this
+      # tap runs their smoke tests, so the install is worth the minutes here.
+      install-and-test: true
