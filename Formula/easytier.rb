@@ -4,10 +4,10 @@ class Easytier < Formula
   url "https://github.com/EasyTier/EasyTier/archive/refs/tags/v2.4.5.tar.gz"
   sha256 "8bce53d0390bc9b2842bb863de1d4f18e6bb145fa41ec9d49683285e54423b98"
   license "LGPL-3.0"
-  head "https://github.com/EasyTier/EasyTier", branch: "main"
+  head "https://github.com/EasyTier/EasyTier"
 
   livecheck do
-    url :url
+    url :head
     strategy :github_latest
   end
 
@@ -43,8 +43,10 @@ class Easytier < Formula
   end
 
   test do
+    # `cargo install` from the `easytier` crate builds these two only; the test
+    # used to check `easytier-web` as well, which is a different crate and was
+    # never installed, so `brew test` always failed.
     system bin/"easytier-core", "-h"
     system bin/"easytier-cli", "-h"
-    system bin/"easytier-web", "-h"
   end
 end

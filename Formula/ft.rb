@@ -5,10 +5,10 @@ class Ft < Formula
   sha256 "e7b30870053a9369d84f40402ee41fd06cd7700facf2f4cfec273aa52423bb91"
   license "LGPL-2.1-only"
 
-  head "https://github.com/huanguan1978/ft", branch: "main"
+  head "https://github.com/huanguan1978/ft"
 
   livecheck do
-    url :url
+    url :head
     strategy :github_latest
   end
 
