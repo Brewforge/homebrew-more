@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   validate:
-    uses: Brewforge/.github/.github/workflows/tap-validate.yml@main
+    uses: Brewforge/.github/.github/workflows/tap-validate.yml@v1
     with:
       tap: brewforge/more
       # Four of the eleven formulae are compiled per architecture and only this
