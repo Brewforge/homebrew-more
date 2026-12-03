@@ -1,6 +1,6 @@
 cask "openresearch" do
-  version "0.2.30"
-  sha256 "f9f30d75f60055784993fdac8b1893801d509524f35ef168c4b765c183cb4f6e"
+  version "0.2.31"
+  sha256 "4b62bd68bbf6b6ae4075d83a541ffa06a6586cb083e2bd08709d5f840789ea49"
 
   url "https://github.com/alphaXiv/OpenResearch/releases/download/v#{version}/OpenResearch.dmg"
   name "OpenResearch"
