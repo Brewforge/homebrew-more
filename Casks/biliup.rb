@@ -2,12 +2,12 @@ cask "biliup" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "macos", linux: "linux"
 
-  version "1.3.7"
+  version "1.3.8"
   # Upstream stopped publishing a macOS x86_64 build in 1.3.6, so the cask is
   # arm64-only on macOS and keeps both Linux architectures.
-  sha256 arm:          "946e1bd11102b4658afc301e54b37b89291c47928aa6862cb8683d07e4ab7a85",
-         arm64_linux:  "2710baa72d5a92cbe23c8fdd75275daa7ed989c6d776a9654313f26fa6f986b4",
-         x86_64_linux: "79cf3d1171c0b9c4ec3fa8913709c5868def7268caf68763fe8b5d9626c4814b"
+  sha256 arm:          "49fd2c5c9aa32365838695310cb7892ce4c62be94bceb6e728abce4264789488",
+         arm64_linux:  "b7750b66eaf801899a3b89a693efe62f09f492a72fafe265ff0fe3f4b6fe681d",
+         x86_64_linux: "1dd2d1c6128923e11210328f3cc0d07d2360cc02d506358b06b8a8605f6a33e5"
 
   on_macos do
     depends_on arch: :arm64
