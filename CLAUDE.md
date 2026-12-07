@@ -36,3 +36,10 @@ formula 还会跑 `brew test`。所以 formula 的 test 块必须能真跑通。
   `easytier-web`，`hexinsuyangsummary` 曾用不存在的 `-v`，两者都让 `brew test` 永远失败。
 - 资产名比 tag 更精确时（`1.1.33.272` vs tag `1.1.33`），`version` 用构建号、`url` 用
   `version.major_minor_patch` 拼 tag，`livecheck` 用 `:github_releases` 的 block 形式读资产名。
+- **按平台分发的预编译二进制写成 cask，不要写成 formula**：formula 的 `url` / `sha256` 一旦
+  按平台区分就只能落进 `on_*` 块，而 `brew bump-formula-pr` 只改平台无关的顶层 stanza
+  （`utils/ast.rb` 的 `stable_children`），直接报 `Could not find 'url' stanza!`；官方 Cookbook
+  允许嵌套进 `on_*` 的组件也不含 url/sha256（只有 dependencies / resources / patches /
+  conflicts / deprecations / `keg_only`）。cask 侧是一等公民：一个 url 模板 +
+  `sha256 arm:/intel:/arm64_linux:/x86_64_linux:`，`brew bump-cask-pr` 会四个平台一起更新。
+  `openresearch-cli` 就是因为写成 formula 才每天 bump 失败（#198），现已改为 cask。
