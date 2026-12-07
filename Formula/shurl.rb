@@ -10,6 +10,10 @@ class Shurl < Formula
     regex(/^v?(\d+(?:\.\d+)+)$/i)
   end
 
+  # 上游只发一个 arm64 的预编译二进制（shurl.tar.gz 里是 Mach-O arm64），
+  # 没有 x86_64 资产，也没有源码可编译。
+  depends_on arch: :arm64
+
   def install
     bin.install "shurl"
   end
