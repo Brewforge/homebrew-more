@@ -1,6 +1,6 @@
 cask "rex-app@preview" do
-  version "1.0.1,2429"
-  sha256 "e565863659465119fcdc2e21950b0a252445d8897adab23e090ad527d1c80ca3"
+  version "1.0.2,2490"
+  sha256 "5ad4637895dab5f47fabd0d1fc132ebcf425061cb41504ccbc334bc4112edd2c"
 
   url "https://blob.superlogical.com/public/rex-app/preview/Rex-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Rex"
