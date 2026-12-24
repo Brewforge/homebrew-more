@@ -2,11 +2,11 @@ cask "easytier-cli" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "macos", linux: "linux"
 
-  version "2.6.4"
-  sha256 arm:          "4be1882d1aa36d31c1d6ba0596f2cf8a097e371f8da124212324b2e0f8df7e4b",
-         intel:        "89fc28a6e6995259d76ce3f11775220e8a21c760e94df91a6a9db30a69b6982e",
-         arm64_linux:  "f533ec25a7ea714e09f645615012200278058525795cc3bb690ff011aec1a70f",
-         x86_64_linux: "61b659eaedba658fa66fe47d17e1426cdd77e5d02fa15fed447bb4357c09dfd6"
+  version "2.7.2"
+  sha256 arm:          "03f862277038030a58b875c2d091a3933727669bc1ad1ec77dda90bd15ccf9ab",
+         intel:        "e9b7faff2c159d5a50d4a14c276f9115931d368df1950e717bca9895276f4797",
+         arm64_linux:  "61e122eb92a778f8128629ebf4e606ba9f16adf1ca734e0b8a120cef0cd22234",
+         x86_64_linux: "5778924eea15fc83f5019cbc26f578bb7d20e9e597c9306244d3561304b1329f"
 
   url "https://github.com/EasyTier/EasyTier/releases/download/v#{version}/easytier-#{os}-#{arch}-v#{version}.zip"
   name "EasyTier"
