@@ -1,8 +1,8 @@
 class Easytier < Formula
   desc "Simple, decentralized mesh VPN with WireGuard support"
   homepage "https://easytier.cn/"
-  url "https://github.com/EasyTier/EasyTier/archive/refs/tags/v2.6.4.tar.gz"
-  sha256 "352c0866da709415a837405a6ce4f51b8dfae27e5d5c1da1fb4d8f7338e46795"
+  url "https://github.com/EasyTier/EasyTier/archive/refs/tags/v2.7.2.tar.gz"
+  sha256 "0c8140d17cee4ffdba84b944219fd892f8883b460b01f5d40cd11811691efdc4"
   license "LGPL-3.0"
   head "https://github.com/EasyTier/EasyTier"
 
