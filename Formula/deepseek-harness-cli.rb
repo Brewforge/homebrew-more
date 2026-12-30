@@ -1,8 +1,8 @@
 class DeepseekHarnessCli < Formula
   desc "Composable agent harness where everything is a plugin"
   homepage "https://github.com/deepseek-ai/deepseek-harness"
-  url "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.4.0-rc.1.tgz"
-  sha256 "eaf28241648509bf3ad284941bfa80487603cc80f654664f317a8c3d11ead6ce"
+  url "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.4.0-rc.2.tgz"
+  sha256 "133eac8e5a8d5b85da6c9d8f1c1197d0d6390f3837a6c80b3d9fc2ed28e66c07"
   license "MIT"
 
   livecheck do
